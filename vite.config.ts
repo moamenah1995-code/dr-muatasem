@@ -6,7 +6,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/Dr-Motasem-Alnsour-Jordanian-Board-of-Family-Medicine/',
+    base: '/',
     plugins: [
       react(),
       tailwindcss(),
